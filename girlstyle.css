@@ -725,12 +725,30 @@
     /* center column */
 }
 
+/* Desktop (your current perfect look) */
 .p5 {
     margin-top: -70px;
-    /* adjust as needed */
 }
 
 .p7 {
     margin-top: -230px;
-    /* adjust as needed */
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .p5 {
+        margin-top: -40px;
+    }
+
+    .p7 {
+        margin-top: -120px;
+    }
+}
+
+/* Mobile (best: remove shifting) */
+@media (max-width: 480px) {
+    .p5,
+    .p7 {
+        margin-top: 0;
+    }
 }
