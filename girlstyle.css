@@ -753,3 +753,12 @@
         margin-top: 0;
     }
 }
+@media (max-width: 414px) {
+    .p5 {
+        margin-top: -40px;
+    }
+
+    .p7 {
+        margin-top: -129px;
+    }
+}
