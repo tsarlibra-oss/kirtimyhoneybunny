@@ -724,3 +724,13 @@
     grid-column: 2 / 3;
     /* center column */
 }
+
+.p5 {
+    margin-top: -70px;
+    /* adjust as needed */
+}
+
+.p7 {
+    margin-top: -230px;
+    /* adjust as needed */
+}
