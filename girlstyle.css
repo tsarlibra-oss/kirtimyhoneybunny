@@ -737,16 +737,17 @@
 /* Tablet */
 @media (max-width: 768px) {
     .p5 {
-        margin-top: -40px;
+        margin-top: -45px;
     }
 
     .p7 {
-        margin-top: -120px;
+        margin-top: -150px;
     }
 }
 
 /* Mobile (best: remove shifting) */
 @media (max-width: 480px) {
+
     .p5,
     .p7 {
         margin-top: 0;
