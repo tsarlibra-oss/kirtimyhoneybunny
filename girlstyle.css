@@ -718,41 +718,42 @@
     aspect-ratio: 320 / 568;
 }
 
-/* Row 3 (center only) */
+/* Row 3 — center column only */
 .p7 {
     aspect-ratio: 1 / 1;
     grid-column: 2 / 3;
-    /* center column */
 }
 
-/* Desktop (your current perfect look) */
+/* Responsive overlap using vw-based margins */
 .p5 {
-    margin-top: -70px;
+    margin-top: calc(-1 * (100vw / 3) * 0.22);
 }
 
 .p7 {
-    margin-top: -230px;
+    margin-top: calc(-1 * (100vw / 3) * 0.72);
 }
 
-/* Tablet */
-@media (max-width: 768px) {
+/* Constrain on large screens if you have a max-width container */
+@media (min-width: 900px) {
     .p5 {
-        margin-top: -65px;
+        margin-top: -70px;
     }
 
     .p7 {
-        margin-top: -180px;
+        margin-top: -230px;
     }
 }
 
-/* Mobile (best: remove shifting) */
-@media (max-width: 480px) {
+@media (max-width: 375px) {
+    .p5 {
+        margin-top: -27px;
+    }
 
-    .p5,
     .p7 {
-        margin-top: 0;
+        margin-top: -9px;
     }
 }
+
 @media (max-width: 414px) {
     .p5 {
         margin-top: -40px;
